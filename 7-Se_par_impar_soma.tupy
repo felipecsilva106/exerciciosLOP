@@ -1,0 +1,13 @@
+#Declaração de variáveis
+inteiro A
+
+#Entrada
+ler(A)
+
+#Saída
+se A mod 2 != 0:
+    A <- A + 8
+    escrever("Número é Impar e sua soma é:", A)
+senão:
+    A <- A + 5
+    escrever("Número é Par e sua soma é:", A)

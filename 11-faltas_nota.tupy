@@ -1,0 +1,14 @@
+#Declaração de variáveis
+inteiro faltas
+real notaFinal
+
+#Entrada
+ler(faltas, notaFinal)
+
+se faltas > 15:
+    escrever("Reprovado por faltas")
+senão:
+    se notaFinal >= 50.0:
+        escrever("Aprovado")
+    senão:
+        escrever("Reprovado por nota : ", notaFinal)

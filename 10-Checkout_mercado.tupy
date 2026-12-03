@@ -1,0 +1,14 @@
+#Declaração de variáveis
+real valor
+
+#Entrada
+ler(valor)
+
+enquanto valor < 0.0:
+    escrever("Valor inválido, escreva novamente.")
+    ler(valor)
+se valor > 100.0:
+    valor <- valor - (valor * 0.10)
+senão:
+    valor <- valor - (valor * 0.05)
+escrever("O valor final é de: ",valor)

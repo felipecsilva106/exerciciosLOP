@@ -1,0 +1,11 @@
+#Declaração de variáveis
+inteiro A
+
+#Entrada
+ler(A)
+
+#Saída
+se A mod 3 != 0 e A mod 5 != 0:
+    escrever("Não é múltiplo de 3 e 5")
+senão:
+    escrever("É múltiplo de 3 e 5")
